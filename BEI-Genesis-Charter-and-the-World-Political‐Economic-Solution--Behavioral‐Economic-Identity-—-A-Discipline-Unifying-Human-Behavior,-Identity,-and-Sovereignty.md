@@ -1,4 +1,7 @@
 
+<img width="1024" height="1024" alt="BEI_EN Image Oct 19, 2025 _EN_BEI" src="https://github.com/user-attachments/assets/07ef5499-8d1b-4f96-8dad-cf7da5e50750" />
+
+
 BEI Genesis Charter and the World Political-Economic Solution
 Behavioral-Economic Identity — A Discipline Unifying Human Behavior, Identity, and Sovereignty
 Origin: 1999 · An Everlasting Endeavor for Human Civilization
